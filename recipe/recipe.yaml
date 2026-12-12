@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: guidata
-  version: "3.17.3"
+  version: "3.17.4"
 
 package:
   name: guidata
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 1855b02b5e427940469dec462964313a86ba56f0eee409e451c5a9b0e1c44fca
+  sha256: d151b3e9bf5008a11ea5b635e3bd34a72a13b80c826ffda1c1e5a8c7a7050d04
 
 build:
   number: 0
